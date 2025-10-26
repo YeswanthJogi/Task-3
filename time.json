@@ -1,0 +1,17 @@
+[
+  {
+    "time": { "$date": "2025-10-25T10:00:00Z" },
+    "temperature": 27,
+    "humidity": 60
+  },
+  {
+    "time": { "$date": "2025-10-25T11:00:00Z" },
+    "temperature": 29,
+    "humidity": 55
+  },
+  {
+    "time": { "$date": "2025-10-25T12:00:00Z" },
+    "temperature": 30,
+    "humidity": 52
+  }
+]
